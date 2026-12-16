@@ -1,5 +1,5 @@
 var DATOS = {
-  "ultimaActualizacion": "2026-12-16T01:50:47",
+  "ultimaActualizacion": "2026-12-16T16:38:26",
   "partidos": [
     {
       "id": 1,
